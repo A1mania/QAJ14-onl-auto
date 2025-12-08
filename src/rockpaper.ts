@@ -25,4 +25,4 @@ export class RockPaperScissors {
 
     return "player";
   }
-}
+  }
